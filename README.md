@@ -129,7 +129,7 @@ The primary engineering systems, network infrastructure, and automation suites a
 7. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 8. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 9. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
-10. ⬆️ Pushed commit(s) to [hhklabs/networking](https://github.com/hhklabs/networking)<br>
+10. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
