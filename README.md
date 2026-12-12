@@ -125,11 +125,11 @@ The primary engineering systems, network infrastructure, and automation suites a
 3. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 4. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 5. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
-6. ⭐ Starred [N-SUDY/recap-en-to-mm](https://github.com/N-SUDY/recap-en-to-mm)<br>
+6. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 7. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
-8. ⭐ Starred [taikkyithar/BackBenchersAcademy](https://github.com/taikkyithar/BackBenchersAcademy)<br>
-9. ⭐ Starred [taikkyithar/recap-en-to-mm](https://github.com/taikkyithar/recap-en-to-mm)<br>
-10. ⭐ Starred [taikkyithar/Audiobook-Studio](https://github.com/taikkyithar/Audiobook-Studio)<br>
+8. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
+9. ⭐ Starred [N-SUDY/recap-en-to-mm](https://github.com/N-SUDY/recap-en-to-mm)<br>
+10. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
