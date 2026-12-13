@@ -128,8 +128,8 @@ The primary engineering systems, network infrastructure, and automation suites a
 6. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 7. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 8. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
-9. ⭐ Starred [N-SUDY/recap-en-to-mm](https://github.com/N-SUDY/recap-en-to-mm)<br>
-10. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
+9. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
+10. ⭐ Starred [N-SUDY/recap-en-to-mm](https://github.com/N-SUDY/recap-en-to-mm)<br>
 <!--RECENT_ACTIVITY:end-->
 
 ---
