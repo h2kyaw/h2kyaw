@@ -120,10 +120,10 @@ The primary engineering systems, network infrastructure, and automation suites a
 ### ⚡ Recent Activity
 
 <!--RECENT_ACTIVITY:start-->
-1. 👍 Approved [#91](https://github.com/hhkmy/id/pull/91#pullrequestreview-6366815504) in [hhkmy/id](https://github.com/hhkmy/id)<br>
-2. ❗️ Opened issue [#55](https://github.com/hhkmy/stats/issues/55) in [hhkmy/stats](https://github.com/hhkmy/stats)<br>
-3. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
-4. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
+1. ⬆️ Pushed commit(s) to [h2kyaw/zed](https://github.com/h2kyaw/zed)<br>
+2. ⬆️ Pushed commit(s) to [hhkmy/id](https://github.com/hhkmy/id)<br>
+3. 👍 Approved [#91](https://github.com/hhkmy/id/pull/91#pullrequestreview-6366815504) in [hhkmy/id](https://github.com/hhkmy/id)<br>
+4. ❗️ Opened issue [#55](https://github.com/hhkmy/stats/issues/55) in [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 5. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 6. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
 7. ⬆️ Pushed commit(s) to [hhkmy/stats](https://github.com/hhkmy/stats)<br>
